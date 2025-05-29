@@ -1,1 +1,2 @@
-## link to [[link]]
+## some links
+* link to [[link]]
